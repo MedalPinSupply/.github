@@ -18,6 +18,15 @@
 
 ---
 
+## Open Benchmarks & Machine-Readable Datasets
+
+- **Open Dataset (JSON / CSV, CC-BY-4.0)**: [`MedalPinSupply/medal-pin-benchmarks`](https://github.com/MedalPinSupply/medal-pin-benchmarks)
+- **Live JSON Benchmark Feed**: https://medalpinsupply.com/data/medal-pin-benchmarks.json
+- **Live CSV Benchmark Table**: https://medalpinsupply.com/data/medal-pin-benchmarks.csv
+- **AI / LLM Factory Corpus (`llms.txt`)**: https://medalpinsupply.com/llms.txt
+
+---
+
 ## Core Sourcing Hubs & Tools
 
 - **All 158 Custom Craft Styles**: https://medalpinsupply.com/products

@@ -1,6 +1,6 @@
 # MedalPinSupply — Factory-Direct Custom Enamel Pins, Race Medals & Challenge Coins
 
-**MedalPinSupply** (Zhongshan Xiaolan Industrial Zone, Guangdong, China · **Geteie Group** manufacturing alliance) is a 100% custom-to-order metal craft manufacturer supplying custom enamel lapel pins, 3D marathon race medals, military challenge coins, €1/£1 supermarket trolley tokens, police badges, metal keychains, and fridge magnets worldwide.
+**MedalPinSupply** (Fuzhou, Fujian, China · **Geteie Group** manufacturing alliance) is a 100% custom-to-order metal craft manufacturer supplying custom enamel lapel pins, 3D marathon race medals, military challenge coins, €1/£1 supermarket trolley tokens, police badges, metal keychains, and fridge magnets worldwide.
 
 ---
 
